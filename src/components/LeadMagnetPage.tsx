@@ -155,6 +155,24 @@ function tableKey(table: Extract<GuideBlock, { kind: "table" }>) {
   return table.label ?? table.headers.join("|");
 }
 
+function isQuickAnswer(paragraph: string) {
+  return paragraph.startsWith("**Quick answer:**");
+}
+
+function isUpdatedLine(paragraph: string) {
+  return /^Updated [A-Z][a-z]+ \d{1,2}, \d{4}\.?$/.test(paragraph);
+}
+
+function GuideLedeParagraph({ paragraph }: { paragraph: string }) {
+  const copy = (
+    <p className={isUpdatedLine(paragraph) ? "guide-updated" : "guide-copy"}>
+      <GuideInline text={paragraph} />
+    </p>
+  );
+  if (!isQuickAnswer(paragraph)) return copy;
+  return <div className="guide-quick-answer">{copy}</div>;
+}
+
 function GuideLink({ link }: { link: LeadMagnetLink }) {
   const className = link.href === "/contact/" ? "btn" : "footer-link";
   const isFile = /\.pdf$/i.test(link.href);
@@ -256,6 +274,14 @@ export default function LeadMagnetPage({ magnet }: { magnet: LeadMagnet }) {
   const outline = guideOutline(magnet);
   const groups = groupSections(outline.sections);
   const showToc = outline.toc.length > 0;
+  const lede = magnet.lede ?? [];
+  const hoistOpening = lede.some(isQuickAnswer) && lede.some(isUpdatedLine);
+  const opening = hoistOpening
+    ? lede.filter((paragraph) => isQuickAnswer(paragraph) || isUpdatedLine(paragraph))
+    : [];
+  const bodyLede = hoistOpening
+    ? lede.filter((paragraph) => !isQuickAnswer(paragraph) && !isUpdatedLine(paragraph))
+    : lede;
 
   return (
     <ParkSky tone="park">
@@ -280,6 +306,13 @@ export default function LeadMagnetPage({ magnet }: { magnet: LeadMagnet }) {
           </div>
           <h1 className="ui-title ui-title-lg">{magnet.title}</h1>
           <p className="text-lg leading-relaxed text-ink-soft">{magnet.note}</p>
+          {opening.length ? (
+            <div className="guide-opening">
+              {opening.map((paragraph) => (
+                <GuideLedeParagraph key={paragraph} paragraph={paragraph} />
+              ))}
+            </div>
+          ) : null}
           {magnet.introVideo ? (
             <GuideClip src={magnet.introVideo} label="Welcome to the band routine" />
           ) : null}
@@ -302,12 +335,10 @@ export default function LeadMagnetPage({ magnet }: { magnet: LeadMagnet }) {
         {showToc ? <GuideToc items={outline.toc} /> : null}
 
         <div className="guide-body">
-        {magnet.lede?.length ? (
+        {bodyLede.length ? (
           <div className="guide-lede">
-            {magnet.lede.map((paragraph) => (
-              <p key={paragraph} className="guide-copy">
-                <GuideInline text={paragraph} />
-              </p>
+            {bodyLede.map((paragraph) => (
+              <GuideLedeParagraph key={paragraph} paragraph={paragraph} />
             ))}
           </div>
         ) : null}
