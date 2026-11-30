@@ -2414,6 +2414,118 @@ export const leadMagnets: LeadMagnet[] = [
       },
     ],
   },
+  {
+    slug: "towel-drill-for-young-pitchers",
+    title: "The Towel Drill: Indoor Pitching Practice for Young Pitchers (No Ball Needed)",
+    metaTitle: "Towel Drill for Young Pitchers: Indoor Practice | Pitching101",
+    metaDescription:
+      "No yard, no problem. The towel drill lets young pitchers practice balance, stride, and finish indoors with no ball. 3 simple steps parents can set up at home.",
+    ogTitle: "The Towel Drill: Indoor Pitching Practice (No Ball Needed)",
+    ogDescription:
+      "Grip, stride, snap. A simple indoor pitching drill with a hand towel that parents can set up in the living room.",
+    twitterTitle: "The Towel Drill: Indoor Pitching Practice (No Ball Needed)",
+    twitterDescription:
+      "Grip, stride, snap. A simple indoor pitching drill with a hand towel that parents can set up in the living room.",
+    // No per-guide share image. Long-form guides use the default /og/home.png.
+    ogImage: OG_IMAGE,
+    ogImageAlt: OG_IMAGE_ALT,
+    datePublished: "2026-11-30",
+    kicker: "Free guide",
+    note: "Rainy day? Small living room? A hand towel lets your pitcher practice the whole pitching motion without throwing a ball. Here's how to set it up in three simple steps.",
+    topic: "Lessons",
+    tags: ["Parent Series", "Practice", "Beginner-friendly", "Free"],
+    icon: "/assets/icons/icon-free-guide-v2.png",
+    emailSubject: "The Towel Drill",
+    cta: "Contact",
+    ctaHref: "/contact/",
+    lede: [
+      "**Quick answer:** The towel drill is pitching practice with a hand towel instead of a ball. Your pitcher holds the towel like a ball, goes through their normal motion, and snaps the towel toward a target at the finish. It's a great way to practice balance, the stride, and a full finish indoors, with very light effort on the arm.",
+      "Updated November 30, 2026.",
+      "Some days you just can't get outside. Rain, darkness after school, or no catch partner around. The towel drill keeps the motion fresh without a ball, a net, or a big yard. All you need is a small hand towel and a little space.",
+      "Why parents like it: there's nothing to chase and nothing to break, and it's easy to watch. You can see the whole motion from start to finish.",
+    ],
+    sections: [
+      {
+        heading: "Step 1: Grip",
+        blocks: [
+          {
+            kind: "p",
+            text: "Fold a small hand towel in half and have your pitcher hold one end, the same way they'd hold a ball, with the rest hanging down. A little towel tail (about the length of a forearm) is plenty.",
+          },
+          {
+            kind: "p",
+            text: '**Try it:** "Grip it like a baseball." Same fingers, same hand position they\'d use in a real throw.',
+          },
+        ],
+      },
+      {
+        heading: "Step 2: Stride",
+        blocks: [
+          {
+            kind: "p",
+            text: "Your pitcher starts sideways, just like on the mound, and takes their normal stride toward a target. The goal is a smooth, balanced step straight at the target, not a big lunge.",
+          },
+          {
+            kind: "p",
+            text: '**Try it:** set a target in front of them, like a pillow on a chair or your open hand held out. Say "step to the target" before each rep. If you want a simple line to step on, lay down a second towel or a strip of tape.',
+          },
+        ],
+      },
+      {
+        heading: "Step 3: Snap",
+        blocks: [
+          {
+            kind: "p",
+            text: 'As the arm comes through, the towel snaps forward toward the target, and your pitcher finishes with the chest out over the front leg. A good finish sounds like a quiet "pop" of the towel out front.',
+          },
+          {
+            kind: "p",
+            text: "**Try it:** hold your target hand where the towel reaches at the finish. They try to snap the towel toward your hand with a full, relaxed finish. If they're rushing, slow it down.",
+          },
+        ],
+      },
+      {
+        heading: "What parents can say",
+        blocks: [
+          {
+            kind: "p",
+            text: 'One cue at a time: "Grip," "Stride," "Snap." Praise good finishes. Five to ten easy reps is a nice session; quality beats quantity.',
+          },
+        ],
+      },
+      {
+        heading: "Keep it easy on the arm",
+        blocks: [
+          {
+            kind: "p",
+            text: "This is light motion practice, not a workout. Keep the effort relaxed, keep sessions short, and keep normal rest days. If you ever have questions about soreness, talk to your doctor.",
+          },
+        ],
+      },
+      {
+        heading: "Keep learning",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "New to pitching? Start with [How to Teach a Kid to Pitch](/guides/how-to-teach-a-kid-to-pitch/).",
+              "Ready for the stretch? See [Pitching From the Stretch](/guides/pitching-from-the-stretch-for-beginners/).",
+              "Working on aim? Try [Aim Small, Miss Small](/guides/how-to-throw-strikes-aim-small-miss-small/).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Want a hand?",
+        blocks: [
+          {
+            kind: "p",
+            text: "If you're in Naples or Collier County and want help building your pitcher's motion, send me a note through the [contact form](/contact/).",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getLeadMagnet(slug: string) {
