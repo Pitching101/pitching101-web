@@ -2529,6 +2529,119 @@ export const leadMagnets: LeadMagnet[] = [
       },
     ],
   },
+  {
+    slug: "young-pitcher-glove-arm-basics",
+    title: "Glove Arm Basics: Help Your Young Pitcher Aim With the Glove (3 Simple Steps)",
+    metaTitle: "Glove Arm Basics for Young Pitchers: 3 Steps | Pitching101",
+    metaDescription:
+      "Is your young pitcher's glove flying open? Learn 3 simple glove-arm steps parents can practice at home to help with balance, aim, and throwing more strikes.",
+    ogTitle: "Glove Arm Basics: Help Your Young Pitcher Aim With the Glove",
+    ogDescription:
+      "Point it, keep it steady, pull it in. 3 simple glove-arm steps parents can practice in the yard for better balance and aim.",
+    twitterTitle: "Glove Arm Basics: Help Your Young Pitcher Aim With the Glove",
+    twitterDescription:
+      "Point it, keep it steady, pull it in. 3 simple glove-arm steps parents can practice in the yard for better balance and aim.",
+    // No per-guide share image. Long-form guides use the default /og/home.png.
+    ogImage: OG_IMAGE,
+    ogImageAlt: OG_IMAGE_ALT,
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    kicker: "Free guide",
+    note: "The arm that doesn't throw the ball does a lot of the work. Here's how to help your pitcher point the glove, keep it steady, and pull it in, in three simple steps you can practice in the yard.",
+    topic: "Strikes",
+    tags: ["Parent Series", "Aim", "Beginner-friendly", "Free"],
+    icon: "/assets/icons/icon-free-guide-v2.png",
+    emailSubject: "Glove Arm Basics",
+    cta: "Contact",
+    ctaHref: "/contact/",
+    lede: [
+      "**Quick answer:** Point the glove at the target, keep it steady instead of flying open, and pull it in to the chest as you throw. Those three glove-arm steps help with balance and aim, and you can practice them during easy catch in the yard.",
+      "Updated December 21, 2026.",
+      "When parents watch a pitch, they watch the throwing arm. But the other arm, the glove arm, quietly helps with balance and aim. When the glove flies open or flops down, the body often spins open too, and the ball tends to sail off target. When the glove stays steady, the throw usually gets straighter.",
+      "The good news: this is easy to practice. No mound needed, and it fits into easy catch you're already doing.",
+    ],
+    sections: [
+      {
+        heading: "Step 1: Point the glove at the target",
+        blocks: [
+          {
+            kind: "p",
+            text: "As your pitcher strides toward you, the glove reaches out toward the target, like pointing at where the ball is going.",
+          },
+          {
+            kind: "p",
+            text: '**Try it:** during easy catch, say "point it" before each throw. Your pitcher points the glove right at your glove, then throws.',
+          },
+        ],
+      },
+      {
+        heading: "Step 2: Keep it steady, not flying open",
+        blocks: [
+          {
+            kind: "p",
+            text: "The glove should stay out in front, not fly off to the side or drop down to the hip. A steady glove helps keep the chest pointed at the target a little longer.",
+          },
+          {
+            kind: "p",
+            text: '**Try it:** stand a little to your pitcher\'s glove side and hold up your hand as a "wall." Their glove stays in front and doesn\'t swing out past the wall. Keep it slow and relaxed.',
+          },
+        ],
+      },
+      {
+        heading: "Step 3: Pull the glove in as you throw",
+        blocks: [
+          {
+            kind: "p",
+            text: "As the ball comes out, the glove comes back in to the chest, like hugging a wall in front of them. The glove stays out front and the chest moves forward to meet it.",
+          },
+          {
+            kind: "p",
+            text: '**Try it:** have your pitcher throw and then "freeze" with the glove tucked near the chest for a two-count. If the glove ends up behind them, slow down and try again.',
+          },
+        ],
+      },
+      {
+        heading: "What parents can say",
+        blocks: [
+          {
+            kind: "p",
+            text: 'One short cue at a time: "Point it," "Steady glove," "Glove to chest." Praise the good ones and skip long corrections. A few good reps beat a lot of rushed ones.',
+          },
+        ],
+      },
+      {
+        heading: "Keep it easy on the arm",
+        blocks: [
+          {
+            kind: "p",
+            text: "This is a habit drill, not extra throwing. Do it inside your normal easy catch, keep the effort light, and take rest days. If you ever have questions about soreness, talk to your doctor.",
+          },
+        ],
+      },
+      {
+        heading: "Keep learning",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "New to pitching? Start with [How to Teach a Kid to Pitch](/guides/how-to-teach-a-kid-to-pitch/).",
+              "Ready for the stretch? See [Pitching From the Stretch](/guides/pitching-from-the-stretch-for-beginners/).",
+              "Working on aim? Try [Aim Small, Miss Small](/guides/how-to-throw-strikes-aim-small-miss-small/).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Want a hand?",
+        blocks: [
+          {
+            kind: "p",
+            text: "Glove arm is one of the first things we clean up in lessons. If you're in Naples or Collier County and want help with your pitcher's glove arm and aim, send me a note through the [contact form](/contact/).",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getLeadMagnet(slug: string) {
