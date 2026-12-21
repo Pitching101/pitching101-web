@@ -2529,6 +2529,144 @@ export const leadMagnets: LeadMagnet[] = [
       },
     ],
   },
+  {
+    slug: "hips-lead-the-arm-young-pitchers",
+    title: "Hips Lead the Arm: One Simple Skill for a Smoother, Safer Throw",
+    metaTitle: "Hips Lead the Arm: Pitching Tip for Young Pitchers | Pitching101",
+    metaDescription:
+      'What "hips lead the arm" means for young pitchers, why it helps the arm, and one easy backyard drill parents can run. Pitching lessons in Naples, FL.',
+    ogTitle: "Hips Lead the Arm: One Simple Skill for a Smoother Throw",
+    ogDescription:
+      "Hip, foot, arm. One easy backyard drill to help your young pitcher use the whole body, not just the arm.",
+    twitterTitle: "Hips Lead the Arm: One Simple Skill for a Smoother Throw",
+    twitterDescription:
+      "Hip, foot, arm. One easy backyard drill to help your young pitcher use the whole body, not just the arm.",
+    // No per-guide share image. Long-form guides use the default /og/home.png.
+    ogImage: OG_IMAGE,
+    ogImageAlt: OG_IMAGE_ALT,
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    kicker: "Free guide",
+    note: 'The best throws start from the hips, not the arm. Here is what "hips lead the arm" means, why it matters, and one easy backyard drill to practice it.',
+    topic: "Lessons",
+    tags: ["Parent Series", "Lessons", "Beginner-friendly", "Free"],
+    icon: "/assets/icons/icon-free-guide-v2.png",
+    emailSubject: "Hips Lead the Arm",
+    cta: "Contact",
+    ctaHref: "/contact/",
+    lede: [
+      '**Quick answer:** "Hips lead the arm" means your pitcher\'s hips start moving toward the target before the arm comes forward. The hips go first, the front foot lands, and then the arm follows. This lets the whole body help with the throw, so the arm doesn\'t have to do all the work.',
+      "Updated December 21, 2026.",
+      'Watch a young pitcher who is "all arm" and you\'ll often see the same thing: the body stays still and the arm whips through by itself. Throws come out wild, and the arm ends up doing a job the legs and hips should be sharing.',
+      "The fix is one skill: let the hips lead.",
+    ],
+    sections: [
+      {
+        heading: "What it looks like",
+        blocks: [
+          {
+            kind: "ol",
+            items: [
+              "**Balance.** Lift the front knee and hold for a beat, standing tall.",
+              "**Hips go first.** Move the front hip toward the target, like bumping a door closed with your hip. The arm stays back and relaxed.",
+              "**Land, then throw.** The front foot lands pointing at the target. Now the hips turn, the chest follows, and the arm comes through last.",
+            ],
+          },
+          {
+            kind: "p",
+            text: 'Simple way to say it to your pitcher: "Hip, foot, arm." In that order.',
+          },
+        ],
+      },
+      {
+        heading: "Why it matters",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "**The whole body helps.** Legs and hips add power, so the arm doesn't have to muscle the ball.",
+              "**The arm is on time.** When the hips lead, the arm arrives at the right moment instead of rushing ahead.",
+              "**Easier strikes.** A body that moves toward the target in one line makes it easier to throw the ball where you're aiming.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'One backyard drill: "Hip, Foot, Arm"',
+        blocks: [
+          {
+            kind: "p",
+            text: "You need a glove, a ball, and a partner (you're fine).",
+          },
+          {
+            kind: "ol",
+            items: [
+              "Stand about half your normal throwing distance apart.",
+              "Your pitcher lifts to balance and holds for a beat.",
+              'Say "Hip." They bump the front hip toward you.',
+              'Say "Foot." The front foot lands pointed at you.',
+              'Say "Arm." Now they throw an easy toss to your glove.',
+              "Do a few rounds with your calls, then let them say it to themselves. When it starts to feel smooth, back up to normal distance.",
+            ],
+          },
+          {
+            kind: "p",
+            text: "Keep throws easy and relaxed. This is about order, not effort.",
+          },
+        ],
+      },
+      {
+        heading: "When practice throws are off",
+        blocks: [
+          {
+            kind: "p",
+            text: 'If throws start going everywhere during practice, ease up and go back to slow, smooth "Hip, Foot, Arm" reps, then build back up to normal throws. That\'s a practice fix only. In games, your pitcher just pitches normally.',
+          },
+        ],
+      },
+      {
+        heading: "What parents can say",
+        blocks: [
+          {
+            kind: "p",
+            text: 'Skip the long list of fixes. Pick one cue and stick with it: "Hip first." Praise it when you see it, even if the throw misses.',
+          },
+        ],
+      },
+      {
+        heading: "Keep it easy on the arm",
+        blocks: [
+          {
+            kind: "p",
+            text: "Short, relaxed sessions beat long ones. Keep normal rest days. If you ever have questions about soreness, talk to your doctor.",
+          },
+        ],
+      },
+      {
+        heading: "Keep learning",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "[How to Stand on the Mound (balance)](/guides/how-to-stand-on-the-mound-balance/)",
+              "[Aim Small, Miss Small](/guides/how-to-throw-strikes-aim-small-miss-small/)",
+              "[Strikes Before Speed](/guides/strikes-before-speed-young-pitchers/)",
+              "[Beginner Pitching Series](/guides/beginner-pitching-series/)",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Want help with your pitcher's mechanics?",
+        blocks: [
+          {
+            kind: "p",
+            text: "If you're in Naples or Collier County and want a coach to look at your pitcher's throw, reach out through our [contact form](/contact/).",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getLeadMagnet(slug: string) {
