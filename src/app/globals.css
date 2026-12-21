@@ -3196,6 +3196,16 @@ a.reviews-verified:focus-visible {
   font-family: var(--font-body), system-ui, -apple-system, "Segoe UI", sans-serif;
   word-spacing: 0.04em;
 }
+.guide-hero .guide-opening {
+  width: min(100%, 42rem);
+  text-align: left;
+}
+.guide-updated {
+  margin: 0.85rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
 .guide-hero .bb-chip-row {
   margin-top: 0.35rem;
 }
@@ -3315,6 +3325,16 @@ a.reviews-verified:focus-visible {
   text-align: left;
 }
 .guide-lede .guide-copy:first-child {
+  margin-top: 0;
+}
+.guide-quick-answer {
+  margin: 0 0 0.35rem;
+  padding: 1rem 1.1rem 1.05rem;
+  background: color-mix(in srgb, #f7fbff 82%, #bbd6f1);
+  border: 2px solid color-mix(in srgb, #0f1a2e 14%, #3295fb);
+  border-radius: 10px;
+}
+.guide-quick-answer .guide-copy {
   margin-top: 0;
 }
 .guide-copy strong,
