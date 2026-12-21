@@ -2529,6 +2529,157 @@ export const leadMagnets: LeadMagnet[] = [
       },
     ],
   },
+  {
+    slug: "spring-tryouts-young-pitcher-tips",
+    title: "Spring Tryouts: 5 Simple Ways to Help Your Young Pitcher Get Ready",
+    metaTitle: "Spring Baseball Tryouts: Help Your Young Pitcher | Pitching101",
+    metaDescription:
+      "Spring tryouts coming up? 5 simple ways to help your young pitcher get ready: throw strikes, warm up the same way, use the stretch, field, and reset fast.",
+    ogTitle: "Spring Tryouts: 5 Ways to Help Your Young Pitcher Get Ready",
+    ogDescription:
+      "Strikes, warmup, stretch, fielding, and a quick reset after a miss. Five simple things parents can practice before tryouts.",
+    twitterTitle: "Spring Tryouts: 5 Ways to Help Your Young Pitcher Get Ready",
+    twitterDescription:
+      "Strikes, warmup, stretch, fielding, and a quick reset after a miss. Five simple things parents can practice before tryouts.",
+    // No per-guide share image. Long-form guides use the default /og/home.png.
+    ogImage: OG_IMAGE,
+    ogImageAlt: OG_IMAGE_ALT,
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    kicker: "Free guide",
+    note: "Tryouts can feel like a big deal for a young pitcher. Here are five simple things to practice over the next few weeks, plus what to say on the car ride home.",
+    topic: "Lessons",
+    tags: ["Parent Series", "Tryouts", "Beginner-friendly", "Free"],
+    icon: "/assets/icons/icon-free-guide-v2.png",
+    emailSubject: "Spring Tryouts",
+    cta: "Contact",
+    ctaHref: "/contact/",
+    lede: [
+      "**Quick answer:** To get a young pitcher ready for spring tryouts, focus on strikes, not speed. Warm up the same way every time, practice pitching from the stretch, get off the mound to field the ball, and practice a quick \"next pitch\" reset after a miss. Coaches notice a kid who throws strikes and stays calm.",
+      "Updated December 21, 2026.",
+      "Spring tryouts around Naples and Collier County usually come up soon after the holidays, so check your league's dates. A few short, relaxed practice sessions over the next few weeks will help more than one big cram session the night before.",
+      "The good news: you don't need to add anything fancy. These five things are easy to practice in the backyard, and they're what coaches tend to notice.",
+    ],
+    sections: [
+      {
+        heading: "1. Strikes before speed",
+        blocks: [
+          {
+            kind: "p",
+            text: "Coaches watch for a pitcher who can throw the ball over the plate. Throwing hard and wild doesn't help at a tryout. Throwing strikes with a normal, relaxed arm does.",
+          },
+          {
+            kind: "p",
+            text: '**Try it:** pick one small spot on the glove and play "hit the glove." See [Aim Small, Miss Small](/guides/how-to-throw-strikes-aim-small-miss-small/).',
+          },
+        ],
+      },
+      {
+        heading: "2. Warm up the same way every time",
+        blocks: [
+          {
+            kind: "p",
+            text: "A pitcher who has their own warmup looks ready and feels calmer. Practice the same easy warmup at home so it feels normal on tryout day.",
+          },
+          {
+            kind: "p",
+            text: "**Try it:** use our [pre-catch warmup](/guides/pre-catch-warmup/) before every backyard session, start to finish, in the same order.",
+          },
+        ],
+      },
+      {
+        heading: "3. Practice from the stretch",
+        blocks: [
+          {
+            kind: "p",
+            text: "At many tryouts, coaches ask pitchers to throw from the stretch (the shorter motion used with runners on base). If your pitcher has only practiced the windup, this can catch them off guard.",
+          },
+          {
+            kind: "p",
+            text: "**Try it:** mix in a few throws from the stretch each session. See [Pitching From the Stretch](/guides/pitching-from-the-stretch-for-beginners/).",
+          },
+        ],
+      },
+      {
+        heading: "4. Be ready to field",
+        blocks: [
+          {
+            kind: "p",
+            text: "After the pitch, the pitcher becomes a fielder. A kid who lands balanced with the glove up and ready to move stands out.",
+          },
+          {
+            kind: "p",
+            text: "**Try it:** after a few throws, roll a ground ball back and let them field it and throw to a target. See [After the Pitch](/guides/young-pitcher-fielding-after-the-pitch/).",
+          },
+        ],
+      },
+      {
+        heading: '5. The "next pitch" reset',
+        blocks: [
+          {
+            kind: "p",
+            text: 'Every pitcher misses. What coaches remember is what happens next. Teach one simple reset after a miss: take a breath, step back on the mound, look at the glove, and throw the next one.',
+          },
+          {
+            kind: "p",
+            text: '**Try it:** in practice, after a missed spot, say "Next pitch." Praise the reset, not just the strike.',
+          },
+        ],
+      },
+      {
+        heading: "What to pack",
+        blocks: [
+          {
+            kind: "p",
+            text: "Glove, cleats, water, a hat, and any gear the league lists. Get there early so warmup isn't rushed.",
+          },
+        ],
+      },
+      {
+        heading: "What parents can say",
+        blocks: [
+          {
+            kind: "p",
+            text: 'Before: "Throw strikes and have fun." After: ask "What was your favorite part?" before talking about how it went. Keep it about effort and the reset, not the results.',
+          },
+        ],
+      },
+      {
+        heading: "Keep it easy on the arm",
+        blocks: [
+          {
+            kind: "p",
+            text: "More throwing right before tryouts isn't better. Keep sessions short and relaxed, and keep normal rest days. If you ever have questions about soreness, talk to your doctor.",
+          },
+        ],
+      },
+      {
+        heading: "Keep learning",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "[Aim Small, Miss Small](/guides/how-to-throw-strikes-aim-small-miss-small/)",
+              "[Strikes Before Speed](/guides/strikes-before-speed-young-pitchers/)",
+              "[Pre-catch warmup](/guides/pre-catch-warmup/)",
+              "[Pitching From the Stretch](/guides/pitching-from-the-stretch-for-beginners/)",
+              "[After the Pitch (fielding)](/guides/young-pitcher-fielding-after-the-pitch/)",
+              "[Think Like a Pitcher](/guides/think-like-a-pitcher/)",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Want a hand before tryouts?",
+        blocks: [
+          {
+            kind: "p",
+            text: "If you're in Naples or Collier County and want help getting your pitcher tryout-ready, send me a note through the [contact form](/contact/).",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getLeadMagnet(slug: string) {
