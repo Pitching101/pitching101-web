@@ -2529,6 +2529,143 @@ export const leadMagnets: LeadMagnet[] = [
       },
     ],
   },
+  {
+    slug: "one-cue-young-pitchers",
+    title: "One Cue Before You Throw: How to Stop Overthinking on the Mound",
+    metaTitle: "One Cue for Young Pitchers: Stop Overthinking | Pitching101",
+    metaDescription:
+      "Too many pitching tips at once? Teach your young pitcher the One Cue method (Pick, Say, Throw) with one easy backyard drill. Pitching lessons in Naples, FL.",
+    ogTitle: "One Cue Before You Throw: How to Stop Overthinking on the Mound",
+    ogDescription:
+      "Pick. Say. Throw. One simple skill and backyard drill to help your young pitcher stop overthinking and throw smoother strikes.",
+    twitterTitle: "One Cue Before You Throw: How to Stop Overthinking on the Mound",
+    twitterDescription:
+      "Pick. Say. Throw. One simple skill and backyard drill to help your young pitcher stop overthinking and throw smoother strikes.",
+    // No per-guide share image. Long-form guides use the default /og/home.png.
+    ogImage: OG_IMAGE,
+    ogImageAlt: OG_IMAGE_ALT,
+    datePublished: "2026-12-21",
+    dateModified: "2026-12-21",
+    kicker: "Free guide",
+    note: "Too many tips at once make young pitchers freeze up. Here is the simple \"One Cue\" skill (Pick, Say, Throw) and an easy backyard drill parents can run.",
+    topic: "Strikes",
+    tags: ["Parent Series", "Strikes", "Beginner-friendly", "Free"],
+    icon: "/assets/icons/icon-free-guide-v2.png",
+    emailSubject: "One Cue Before You Throw",
+    cta: "Contact",
+    ctaHref: "/contact/",
+    lede: [
+      '**Quick answer:** "One Cue" means your young pitcher focuses on just one short reminder before each pitch, instead of trying to remember five tips at once. Pick one cue, say it quietly before starting, and throw with only that cue in mind. One cue you can remember beats five you can\'t.',
+      "Updated December 21, 2026.",
+      'When a young pitcher walks a few batters or misses high, it\'s tempting to call out a list of fixes: "Lift your knee! Keep your elbow up! Step straight! Follow through!"',
+      "Most kids can't hold five instructions in their head while throwing a baseball. Their body tightens up, their motion gets stiff, and throws actually get wilder.",
+      "The fix is one simple skill: throw with **one cue**.",
+    ],
+    sections: [
+      {
+        heading: "What it looks like",
+        blocks: [
+          {
+            kind: "ol",
+            items: [
+              '**Pick.** Choose one short cue that helps your pitcher\'s throw the most right now — one or two words, like "Balance," "Hip first," or "Glove spot."',
+              "**Say.** Before starting the motion, your pitcher says that cue quietly to themselves.",
+              "**Throw.** Throw the pitch with that one cue in mind, and nothing else.",
+            ],
+          },
+          {
+            kind: "p",
+            text: "Simple way to remember it: **Pick. Say. Throw.**",
+          },
+        ],
+      },
+      {
+        heading: "Why it matters",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "**Less overthinking.** One clear word keeps the mind calm instead of crowded.",
+              "**Smoother throws.** When a pitcher isn't juggling five corrections, their body moves naturally and stays on time.",
+              "**Better practice.** Working on one cue for a whole catch session actually builds a habit, instead of jumping from fix to fix every pitch.",
+            ],
+          },
+        ],
+      },
+      {
+        heading: 'One backyard drill: "Pick, Say, Throw"',
+        blocks: [
+          {
+            kind: "p",
+            text: "You need a glove, a ball, and a partner (you're fine).",
+          },
+          {
+            kind: "ol",
+            items: [
+              'Before you start catch, ask your pitcher to pick **one** cue for the whole session (for example, "Balance" or "Aim small").',
+              "Before each throw, your pitcher pauses, says their one cue out loud (or quietly to themselves), and throws an easy pitch to your glove.",
+              'After the throw, don\'t add a second tip. Just ask: "Did you feel your cue?"',
+              "Stay with that same one cue for the entire short session. Save any other cue for another day.",
+            ],
+          },
+          {
+            kind: "p",
+            text: "Keep throws easy and relaxed. This is about a clear mind, not throwing harder.",
+          },
+        ],
+      },
+      {
+        heading: "When practice throws are off",
+        blocks: [
+          {
+            kind: "p",
+            text: "If throws start going everywhere during practice, don't pile on new fixes. Ease up, go back to easy throws with that same one cue, and build back up once strikes return. That's a practice fix only. In games, your pitcher just pitches normally with their one cue.",
+          },
+        ],
+      },
+      {
+        heading: "What parents can say",
+        blocks: [
+          {
+            kind: "p",
+            text: 'Be the filter, not the checklist. Before practice or a game, ask: "What\'s your one cue today?" Then leave the rest alone and praise them when you see them sticking to it.',
+          },
+        ],
+      },
+      {
+        heading: "Keep it easy on the arm",
+        blocks: [
+          {
+            kind: "p",
+            text: "Short, focused sessions beat long ones. Keep normal rest days between throwing days. If you ever have questions about arm soreness, talk to your doctor.",
+          },
+        ],
+      },
+      {
+        heading: "Keep learning",
+        blocks: [
+          {
+            kind: "ul",
+            items: [
+              "Need a short cue list? See [Strike Tips](/guides/strike-tips/).",
+              "Working on mound habits? Read [Think Like a Pitcher](/guides/think-like-a-pitcher/).",
+              "Practicing aim? Try [Aim Small, Miss Small](/guides/how-to-throw-strikes-aim-small-miss-small/).",
+              "New to pitching? Start with the [Beginner Pitching Series](/guides/beginner-pitching-series/).",
+            ],
+          },
+        ],
+      },
+      {
+        heading: "Want help picking the right cue for your pitcher?",
+        blocks: [
+          {
+            kind: "p",
+            text: "If you're in Naples or Collier County and want a coach to spot the one thing that will help your pitcher most, reach out through our [contact form](/contact/).",
+          },
+        ],
+      },
+    ],
+  },
 ];
 
 export function getLeadMagnet(slug: string) {
