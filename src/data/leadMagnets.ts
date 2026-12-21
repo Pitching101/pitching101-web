@@ -2333,6 +2333,7 @@ export const leadMagnets: LeadMagnet[] = [
     ogImage: OG_IMAGE,
     ogImageAlt: OG_IMAGE_ALT,
     datePublished: "2026-11-17",
+    dateModified: "2026-11-30",
     kicker: "Free guide",
     note: "The pitch isn't over when the ball leaves the hand. Here's how to help your pitcher finish balanced, get the glove up, and know where to go on a ground ball, in three simple steps you can practice in the yard.",
     topic: "Fielding",
@@ -2342,6 +2343,8 @@ export const leadMagnets: LeadMagnet[] = [
     cta: "Contact",
     ctaHref: "/contact/",
     lede: [
+      "**Quick answer:** Once the ball leaves your child's hand, they become a fielder. Teach them to finish balanced and facing the plate, get the glove up, and decide where the throw goes before the pitch. You can practice all three in the yard with easy catch and a soft ball, on flat ground, at easy effort.",
+      "Updated Nov 30, 2026.",
       "Most young pitchers think their job ends when they let go of the ball. But once the pitch is thrown, the pitcher becomes a fifth infielder. Balls come back up the middle, bunts roll in front of the mound, and someone has to cover first base. Pitchers who know what to do after the pitch save runs, and they feel more confident on the mound.",
       "The good news: this is easy to practice at home, it doesn't take a mound, and it doesn't add extra throwing.",
     ],
@@ -2351,7 +2354,7 @@ export const leadMagnets: LeadMagnet[] = [
         blocks: [
           {
             kind: "p",
-            text: "After the pitch, your pitcher should land balanced with both feet under them, facing the plate. A pitcher who falls off to the side can't react to a ball hit back at them.",
+            text: "After the pitch, your pitcher should land balanced with both feet under them, facing the plate. A pitcher who falls off to the side can't react to a ball hit back at them. That ready finish is the same goal as [how to teach a kid to pitch](/guides/how-to-teach-a-kid-to-pitch/): end facing the plate, ready to field.",
           },
           {
             kind: "p",
@@ -2377,7 +2380,7 @@ export const leadMagnets: LeadMagnet[] = [
         blocks: [
           {
             kind: "p",
-            text: 'Great pitchers have a plan before every pitch: "If it\'s hit to me, where am I throwing?" and "If it\'s hit to the right side, I run to cover first."',
+            text: 'Great pitchers have a plan before every pitch: "If it\'s hit to me, where am I throwing?" and "If it\'s hit to the right side, I run to cover first." With a runner on base, that plan starts from the [stretch](/guides/pitching-from-the-stretch-for-beginners/).',
           },
           {
             kind: "p",
@@ -2390,7 +2393,7 @@ export const leadMagnets: LeadMagnet[] = [
         blocks: [
           {
             kind: "p",
-            text: 'Keep it simple and positive: "Nice ready spot," "Glove up, good," "What was your plan on that one?" One reminder at a time is plenty. Skip the long corrections.',
+            text: 'Keep it simple and positive: "Nice ready spot," "Glove up, good," "What was your plan on that one?" One reminder at a time is plenty. Skip the long corrections. A smooth throw is easier to finish in a ready spot. [Strikes before speed](/guides/strikes-before-speed-young-pitchers/) is why easy effort comes before a radar-gun number.',
           },
         ],
       },
