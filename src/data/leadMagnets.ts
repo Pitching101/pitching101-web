@@ -2568,9 +2568,9 @@ export const leadMagnets: LeadMagnet[] = [
           {
             kind: "ol",
             items: [
-              '**Pick.** Choose one short cue that helps your pitcher\'s throw the most right now — one or two words, like "Balance," "Hip first," or "Glove spot."',
-              "**Say.** Before starting the motion, your pitcher says that cue quietly to themselves.",
-              "**Throw.** Throw the pitch with that one cue in mind, and nothing else.",
+              'Pick. Choose one short cue that helps your pitcher\'s throw the most right now — one or two words, like "Balance," "Hip first," or "Glove spot."',
+              "Say. Before starting the motion, your pitcher says that cue quietly to themselves.",
+              "Throw. Throw the pitch with that one cue in mind, and nothing else.",
             ],
           },
           {
@@ -2602,7 +2602,7 @@ export const leadMagnets: LeadMagnet[] = [
           {
             kind: "ol",
             items: [
-              'Before you start catch, ask your pitcher to pick **one** cue for the whole session (for example, "Balance" or "Aim small").',
+              'Before you start catch, ask your pitcher to pick one cue for the whole session (for example, "Balance" or "Aim small").',
               "Before each throw, your pitcher pauses, says their one cue out loud (or quietly to themselves), and throws an easy pitch to your glove.",
               'After the throw, don\'t add a second tip. Just ask: "Did you feel your cue?"',
               "Stay with that same one cue for the entire short session. Save any other cue for another day.",
